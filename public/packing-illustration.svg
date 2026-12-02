@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="旅行箱与衣物插画">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f5efe2"/><stop offset="1" stop-color="#e7dbc7"/></linearGradient>
+    <linearGradient id="case" x2="0" y2="1"><stop stop-color="#bd9a74"/><stop offset="1" stop-color="#987551"/></linearGradient>
+    <pattern id="grain" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="5" r=".7" fill="#ab967a" opacity=".3"/><circle cx="17" cy="19" r=".6" fill="#ab967a" opacity=".25"/></pattern>
+    <pattern id="stripe" width="25" height="25" patternUnits="userSpaceOnUse"><rect width="25" height="25" fill="#f1e7d4"/><rect width="7" height="25" fill="#a4a17b"/><rect x="14" width="4" height="25" fill="#c1a885"/></pattern>
+    <filter id="shadow"><feDropShadow dx="3" dy="9" stdDeviation="10" flood-color="#524635" flood-opacity=".22"/></filter>
+  </defs>
+  <rect width="900" height="560" fill="url(#paper)"/><rect width="900" height="560" fill="url(#grain)"/>
+  <path d="M0 460C165 430 256 475 397 439s293-24 503 7v114H0Z" fill="#ddd0b8" opacity=".65"/>
+  <g opacity=".6" fill="none" stroke="#818665" stroke-width="5" stroke-linecap="round"><path d="M40 500c40-105 49-187 59-329M86 327c-34-29-49-54-55-80M92 280c28-30 47-47 72-55M58 423c-30-13-45-31-51-56"/><path d="M31 247c30-10 51 0 61 30-28 13-48 5-61-30ZM164 225c-28-12-47-4-61 24 25 15 48 7 61-24ZM7 367c24-10 45-4 55 22-24 14-43 8-55-22Z" fill="#9da385"/></g>
+  <g filter="url(#shadow)" transform="translate(110 90) rotate(-5 340 210)">
+    <rect x="30" y="40" width="665" height="390" rx="47" fill="#6b5844"/>
+    <rect x="40" y="32" width="645" height="390" rx="41" fill="url(#case)" stroke="#5b4a39" stroke-width="11"/>
+    <rect x="58" y="51" width="281" height="351" rx="27" fill="#655b4b" stroke="#d1b48f" stroke-width="7"/>
+    <rect x="362" y="51" width="305" height="351" rx="27" fill="#6e6657" stroke="#d1b48f" stroke-width="7"/>
+    <path d="M350 47v355" stroke="#594839" stroke-width="23"/><path d="M346 47v355" stroke="#d9bd9a" stroke-width="3"/>
+    <rect x="72" y="63" width="250" height="136" rx="16" fill="#ded6c2"/>
+    <path d="M88 106c29-27 65-34 97-31 37 3 68 7 118 30v70H88Z" fill="#8a8d6e"/><path d="M100 119c35-10 66-15 99-13m-99 21c40-8 75-9 109-5m-109 14c41-6 81-7 119-2" stroke="#c7c8ae" stroke-width="5" opacity=".65"/>
+    <rect x="78" y="211" width="238" height="102" rx="14" fill="#eadbc4"/><path d="M78 240c80 27 160 27 238 0M78 271c80 26 160 26 238 0" fill="none" stroke="#d1b899" stroke-width="7"/>
+    <rect x="80" y="325" width="234" height="62" rx="11" fill="url(#stripe)"/>
+    <rect x="376" y="65" width="131" height="145" rx="13" fill="#e7ddca"/><rect x="390" y="73" width="105" height="90" rx="9" fill="#b9baa5"/><path d="M400 117h84" stroke="#6d775f" stroke-width="7"/><rect x="400" y="168" width="82" height="25" rx="8" fill="#f6efe1"/>
+    <rect x="517" y="92" width="70" height="139" rx="14" fill="#e7dbbd" stroke="#b8a681" stroke-width="4"/><rect x="535" y="69" width="33" height="27" rx="6" fill="#d6c6a7"/><path d="M531 154h42" stroke="#b8a681" stroke-width="3"/>
+    <rect x="597" y="120" width="48" height="111" rx="11" fill="#d4c7ab"/><rect x="607" y="101" width="28" height="22" rx="4" fill="#e3d6bf"/><path d="M604 174h35" stroke="#f0e8d8" stroke-width="3"/>
+    <rect x="381" y="247" width="264" height="137" rx="14" fill="#d0bb9e"/><path d="M381 291c86 15 175 15 264 0" stroke="#aa9478" stroke-width="5"/>
+    <rect x="397" y="263" width="111" height="107" rx="11" fill="#e9dcc9"/><path d="M405 297h97m-97 17h97m-97 17h97" stroke="#cbb9a0" stroke-width="5"/>
+    <path d="M546 260c42 0 66 20 86 54-16 25-46 48-87 48-19-35-18-69 1-102Z" fill="#8c8d6f"/><path d="M560 284c23 4 42 17 54 31m-53 20c20-2 37-9 53-20" stroke="#b9b999" stroke-width="5" fill="none"/>
+    <path d="M54 90h-18m18 244h-18m649-245h18m-18 245h18" stroke="#564634" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(770 49) rotate(9)" filter="url(#shadow)"><rect width="90" height="123" rx="3" fill="#f9f2e5"/><rect x="9" y="9" width="72" height="82" fill="#c5d2c5"/><path d="M9 80c20-25 36-39 72-49v60H9Z" fill="#7f9989"/><text x="15" y="110" fill="#796d57" font-family="Georgia" font-size="15" font-style="italic">Austria ♡</text></g>
+  <path d="M708 465q40 16 79 0m-53 23q29 9 58 0" stroke="#9c8765" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
